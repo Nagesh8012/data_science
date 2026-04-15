@@ -1,0 +1,22 @@
+#demonstration of Numeric Data Types using user inputs
+a=int(input("Enter an integer value:"))
+b=float(input("Enter a float value:"))
+real=float(input("Enter real part of Complex number:"))
+imag=float(input("Enter imaginary part of Complex number:"))
+c=complex(real,imag)
+print("\n Numeric Data types:")
+print("Integer:",a,"Type:",type(a))
+print("float:",b,"Type:",type(b))
+print("Complex:",c,"Type:",type(c))
+
+#Arithmetic Operations
+x=float(input("\n Enter first Number:"))
+y=float(input("\n Enter second Number:"))
+print("\n Arithmetic Operations:")
+print("Addition:",x+y)
+print("Substration:",x-y)
+print("Multiplication:",x*y)
+print("Division:",x/y)
+print("Float Division:",x//y)
+print("Modulus:",x%y)
+print("Exponetiation:",x**y)
